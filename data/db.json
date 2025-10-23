@@ -1,0 +1,36 @@
+{
+  "devices": [
+    {
+      "_id": "light_1",
+      "type": "light",
+      "name": "Luz Sala",
+      "state": "off",
+      "brightness": 80
+    },
+    {
+      "_id": "temp_1",
+      "type": "thermostat",
+      "name": "Termostato Hab",
+      "temperature": 22.5,
+      "target": 24.0
+    },
+    {
+      "_id": "waste_1",
+      "type": "waste",
+      "name": "Basura Cocina",
+      "level": 30
+    }
+  ],
+  "batteries": [
+    {
+      "_id": "bat_1",
+      "capacity": 100,
+      "charge": 100
+    },
+    {
+      "_id": "bat_2",
+      "capacity": 50,
+      "charge": 60
+    }
+  ]
+}
